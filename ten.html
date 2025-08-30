@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI CALCULATOR</title>
+    <link rel="stylesheet" href="./ten.css">
+</head>
+<body>
+  <div class="sub">
+    <div class="main">
+    <h2>  BMI CALCULATOR   </h2>
+    <input type="radio" name="male" id="male" placeholder="male">
+    <label for="male">MALE</label>
+    <input type="radio" name="male" id="female">
+    <label for="female">FEMALE</label><br>
+    <input type="text" name="weight" id="weight" placeholder="Enter the weight">
+    <input type="text" name="height" id="height" placeholder="Enter the height">
+    <h2 id="Result"></h2>
+    <p id="underweight" style="margin: 10px;">
+      A BMI below 18.5 suggests you are underweight, Being underweight may indicate insufficient nutrition or underlying health conditions that require attention.
+    </p>
+     <p id="normal" style="margin: 10px;">
+     A BMI between 18.5 and 24.9 means you’re at a healthy weight for your height — associated with the lowest risk of chronic diseases. This range is considered optimal for most adults and is linked to better overall health outcomes.
+    </p>
+     <p id="overweight" style="margin: 10px;">
+    A BMI of 25 and 29.9 suggests excess weight that may increase your risk of developing various health conditions. This category serves as a warning sign that lifestyle changes may be beneficial to prevent progression to obesity.
+    </p>
+     <p id="obese" style="margin: 10px;">
+    You are in the obese range. It’s important to adopt a healthier lifestyle with regular exercise and proper diet, and consider consulting a doctor
+    </p>
+    <button onclick="calculate()"> Calculate</button>
+    <script src="./ten.js"></script>
+    </div>
+  </div>  
+</body>
+</html>
