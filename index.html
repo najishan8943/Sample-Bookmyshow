@@ -3,35 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMI CALCULATOR</title>
-    <link rel="stylesheet" href="./ten.css">
+    <title>BOOK MY SHOW</title>
+    <link rel="stylesheet" href="book.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
 </head>
 <body>
-  <div class="sub">
-    <div class="main">
-    <h2>  BMI CALCULATOR   </h2>
-    <input type="radio" name="male" id="male" placeholder="male">
-    <label for="male">MALE</label>
-    <input type="radio" name="male" id="female">
-    <label for="female">FEMALE</label><br>
-    <input type="text" name="weight" id="weight" placeholder="Enter the weight">
-    <input type="text" name="height" id="height" placeholder="Enter the height">
-    <h2 id="Result"></h2>
-    <p id="underweight" style="margin: 10px;">
-      A BMI below 18.5 suggests you are underweight, Being underweight may indicate insufficient nutrition or underlying health conditions that require attention.
-    </p>
-     <p id="normal" style="margin: 10px;">
-     A BMI between 18.5 and 24.9 means you’re at a healthy weight for your height — associated with the lowest risk of chronic diseases. This range is considered optimal for most adults and is linked to better overall health outcomes.
-    </p>
-     <p id="overweight" style="margin: 10px;">
-    A BMI of 25 and 29.9 suggests excess weight that may increase your risk of developing various health conditions. This category serves as a warning sign that lifestyle changes may be beneficial to prevent progression to obesity.
-    </p>
-     <p id="obese" style="margin: 10px;">
-    You are in the obese range. It’s important to adopt a healthier lifestyle with regular exercise and proper diet, and consider consulting a doctor
-    </p>
-    <button onclick="calculate()"> Calculate</button>
-    <script src="./ten.js"></script>
+    <div id="main">
+        <div class="nav">        
+             <img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20190913114721/Logo-Bookmyshow.png" alt="">
+                <div class="box"><span class="material-symbols-outlined">search</span> 
+                     <p> Search for Movies,Events,Plays etc</p></div>   
+                      <select>
+                        <option selected >Alappuzha</option>
+                        <option value="Kasargod">Kasargod</option>
+                        <option value="Kollam">Kollam</option>
+                        <option value="Kannur">Kannur</option>
+                        <option value="kochi">Kochi</option>
+                        <option value="Kozhikode">Kozhikode</option>
+                       </select>  
+             <button>sign In</button> 
+             <div class="box1">
+                <span  class="material-symbols-outlined">menu</span>
+             </div>    
+        </div>
+    <div class="sub">
+        <ul>
+          <li><a href="/explore/movies-alappuzha?cat=MT">Movies</a></li>
+          <li><a href="/explore/c/stream?cat=Online Streaming Events">Stream</a></li>
+          <li><a href="/explore/events-alappuzha?cat=CT">Events</a></li>  
+          <li><a href="/explore/plays-alappuzha?cat=PL">Plays</a></li>
+          <li><a href="/explore/events-alappuzha?cat=CT">Sports</a></li>  
+          <li><a href="/explore/plays-alappuzha?cat=PL">Activities</a></li>
+        </ul>
+        <ul id="lists">
+            <li>ListYourShows</li>
+            <li>Corporates</li>
+            <li>Offers</li>
+             <li>Gifts</li>
+        </ul>
     </div>
-  </div>  
+        <h2>Recommended Movies</h2>
+        <div class="movies">
+           <div class="movie">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OS8xMCAgMTQuNEsrIFZvdGVz,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00457060-hhrvqzrfsx-portrait.jpg" alt="">
+        <p>Dies Irae</p>
+        <p id="one">Horror/Thriller</p>
+        </div>
+        <div class="movie">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-Ny44LzEwICA0SysgVm90ZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00457717-ckjdfghtkw-portrait.jpg" alt="">
+        <p>Nellikkampoyil Night Riders</p>
+        <p id="one">Mystery/Thriller</p>
+        </div>
+        <div class="movie">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-Ny45LzEwICAxMS4xSysgVm90ZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00465248-anlqjpwusb-portrait.jpg" alt="">
+        <p>The Pet Detective</p>
+        <p id="one">Comedy/Mystery</p>
+        </div>
+        <div class="movie">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OS45LzEwICA4LjJLKyBWb3Rlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00467808-axyafqzvps-portrait.jpg" alt="">
+        <p>Roi Roi Binale</p>
+        <p id="one">Drama/Musical</p>
+        </div>
+       <div class="movie">
+         <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OS43LzEwICAyNUsrIFZvdGVz,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00453094-adqjhyncdr-portrait.jpg" alt="">
+        <p>Baahubali: The Epic</p>
+        <p id="one">Action/Drama/Fantasy</p>
+       </div>
+       <div class="movie">
+         <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OC40LzEwICAxLjlLKyBWb3Rlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00466169-uqkjzszbur-portrait.jpg" alt="">
+        <p>Aaryan</p>
+        <p id="one">Crime/Thriller</p>
+       </div>  
+         <div class="movie">
+         <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OS4xLzEwICAzNEsrIFZvdGVz,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00462034-yfnljpnptk-portrait.jpg" alt="">
+        <p>Bison Kaalamaadan</p>
+        <p id="one">Action/Crime/Drama</p>
+       </div> 
+         <div class="movie">
+         <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OS4zLzEwICA1MzVLKyBWb3Rlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00377351-dtgqlapgna-portrait.jpg" alt="">
+        <p>Kantara:A Legend..</p>
+        <p id="one">Drama/Adventure</p>
+       </div>
+         <div class="movie">
+         <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-Ny44LzEwICA2Ny45SysgVm90ZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00445596-mlaapmpmgx-portrait.jpg" alt="">
+        <p>Dude</p>
+        <p id="one">Comedy/Romantic</p>
+       </div>
+       <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-1440,h-120/stream-leadin-web-collection-202210241242.png" alt="">
+        </div>
+        <h2>The Best of Live Events</h2>
+        <div class="more">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:w-300/icc-womens-2025-best-of-live-events-collection-202508300121.png" alt="">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:l-text,ie-NiBFdmVudHM%3D,co-FFFFFF,ff-Roboto,fs-64,lx-48,ly-320,tg-b,pa-8_0_0_0,l-end:w-300/comedy-shows-collection-202211140440.png" alt="">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:l-text,ie-OSBFdmVudHM%3D,co-FFFFFF,ff-Roboto,fs-64,lx-48,ly-320,tg-b,pa-8_0_0_0,l-end:w-300/kids-banner-desktop-collection-202503251132.png" alt="">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:l-text,ie-MTArIEV2ZW50cw%3D%3D,co-FFFFFF,ff-Roboto,fs-64,lx-48,ly-320,tg-b,pa-8_0_0_0,l-end:w-300/music-shows-collection-202211140440.png" alt="">
+        </div>
+       </div>
+    
+    </div>
 </body>
 </html>
